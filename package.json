@@ -1,0 +1,55 @@
+{
+  "name": "timer",
+  "type": "module",
+  "private": true,
+  "solidrt": {
+    "appId": "com.wellawaretech.timer",
+    "displayName": "Timer",
+    "windowSize": null,
+    "icon": null,
+    "iconBackground": "#20262e",
+    "uses": {
+      "camera": false,
+      "microphone": false,
+      "haptics": true,
+      "internet": false,
+      "wake": true,
+      "exact-wake": true,
+      "notify": true,
+      "alarm": true
+    },
+    "backup": false,
+    "background": "src/background.ts",
+    "runtime": null,
+    "android": {
+      "versionCode": null,
+      "permissions": ["android.permission.USE_EXACT_ALARM"]
+    },
+    "fonts": {
+      "sans": true,
+      "serif": true,
+      "mono": true
+    }
+  },
+  "scripts": {
+    "dev": "sol run --lan",
+    "pack": "sol pack",
+    "server": "sol server",
+    "client": "sol client",
+    "android": "sol android",
+    "check": "sol check",
+    "test": "sol test"
+  },
+  "dependencies": {
+    "solid-js": "2.0.1",
+    "@solidjs/signals": "2.0.1",
+    "@solidjs/universal": "2.0.1",
+    "@solidrt/core": "0.0.93"
+  },
+  "devDependencies": {
+    "@solidrt/cli": "0.0.93",
+    "@solidrt/flux-types": "0.0.93",
+    "@solidrt/test": "0.0.93",
+    "typescript": "^7"
+  }
+}
