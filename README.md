@@ -9,6 +9,17 @@ five minutes.
 > exists to show what SolidRT can do, and building it is how SolidRT itself
 > gets tested and pushed forward: gaps found here become fixes upstream.
 
+## Download
+
+An Android (arm64) APK from the [latest release](https://github.com/antoinevanwel/kitchen-timer/releases/latest):
+[kitchen-timer-android-arm64.apk](https://github.com/antoinevanwel/kitchen-timer/releases/latest/download/kitchen-timer-android-arm64.apk)
+
+The APK is signed with a development key. Allow installs from unknown
+sources to sideload it.
+
+Releases are built by [.github/workflows/release.yml](.github/workflows/release.yml)
+when a `v*` tag is pushed.
+
 ## Development
 
 ```sh

@@ -11,6 +11,7 @@
         "solid-js": "2.0.1",
       },
       "devDependencies": {
+        "@solidrt/android-arm64-v8a": "0.0.93",
         "@solidrt/cli": "0.0.93",
         "@solidrt/flux-types": "0.0.93",
         "@solidrt/test": "0.0.93",
@@ -100,6 +101,8 @@
     "@solidjs/signals": ["@solidjs/signals@2.0.1", "", {}, "sha512-nTdIk7UgGLwATg0wCT/wH/G62aWYjGol2AnqdrN4qVyV7snYTnYoesgJ/G7xRkO34mAr3tayt0cu1+k/dt0lmA=="],
 
     "@solidjs/universal": ["@solidjs/universal@2.0.1", "", { "peerDependencies": { "solid-js": "^2.0.1" } }, "sha512-bokfZ7zVjvzGHLibwa3ozQ6ApsiXDuzrlRndDn5uHbGQ98f7XcIErW4BzPH4Lj1YlOLHQc8zhcWp9shxmyUe4A=="],
+
+    "@solidrt/android-arm64-v8a": ["@solidrt/android-arm64-v8a@0.0.93", "", {}, "sha512-MjJgKgHoElVNmf8Oq2cPgPSkEzFv/LDLwicITvM2SD256P7vAIPWxekZhdse+UephwZRzkL2RRJ5CZ5PGoXxhw=="],
 
     "@solidrt/cli": ["@solidrt/cli@0.0.93", "", { "dependencies": { "@babel/core": "^7.0.0", "@babel/plugin-syntax-jsx": "^7.0.0", "@babel/preset-typescript": "^7.0.0", "@clack/prompts": "^1.7.0", "@jridgewell/remapping": "^2.3.0", "@jridgewell/trace-mapping": "^0.3.25", "@modelcontextprotocol/sdk": "^1.29.0", "@solidjs/babel-plugin": "2.0.1", "bonjour-service": "^1.4.0", "qrcode-generator": "^2.0.4", "zod": "^4.4.3" }, "optionalDependencies": { "@solidrt/darwin-arm64": "0.0.93", "@solidrt/linux-arm64-gnu": "0.0.93", "@solidrt/linux-x64-gnu": "0.0.93", "@solidrt/win32-x64-msvc": "0.0.93" }, "peerDependencies": { "typescript": "^7" }, "bin": { "sol": "bin/sol" } }, "sha512-tF55TZlzRjTpaJz4VHrBB1YGR4MSZUOcDAG6ioBWahg4nv0kRfoY9TvMDReff8gG/P2xpr8oFaZth+OOtffm1A=="],
 
