@@ -5,6 +5,8 @@ an hour; the red wedge shows the time left. The steps get coarser as the dial
 turns: 10 seconds for the first two minutes, then 30 seconds, a minute and
 five minutes.
 
+<img src="docs/screenshot.png" alt="The timer on a phone, the dial set to 3 minutes" width="300">
+
 > This is a demo application for [SolidRT](https://solidrt.com). It
 > exists to show what SolidRT can do, and building it is how SolidRT itself
 > gets tested and pushed forward: gaps found here become fixes upstream.
