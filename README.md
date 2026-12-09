@@ -13,8 +13,8 @@ five minutes.
 
 ## Download
 
-An Android (arm64) APK from the [latest release](https://github.com/antoinevanwel/kitchen-timer/releases/latest):
-[kitchen-timer-android-arm64.apk](https://github.com/antoinevanwel/kitchen-timer/releases/latest/download/kitchen-timer-android-arm64.apk)
+An Android (arm64) APK from the [latest release](https://github.com/wellawaretech/kitchen-timer/releases/latest):
+[kitchen-timer-android-arm64.apk](https://github.com/wellawaretech/kitchen-timer/releases/latest/download/kitchen-timer-android-arm64.apk)
 
 The APK is signed with a development key. Allow installs from unknown
 sources to sideload it.
